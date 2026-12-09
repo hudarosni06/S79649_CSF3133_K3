@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Chronicles | Travel & Adventure</title>
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation Bar -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Destinations</a>
+        <a href="#about">About Me</a>
+        <a href="#goals">Travel Goals</a>
+        <a href="#faq">Travel FAQs</a>
+        <a href="#login">Member Login</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset for side navigation) -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Banner) -->
+        <section id="home" class="hero-section">
+            <img src="hero-bg.jpg" alt="Mountain Landscape" class="hero-img">
+            <div class="overlay-text">
+                <h1>Wanderlust Chronicles</h1>
+                <p>Exploring hidden corners of the globe, one story at a time.</p>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="card-section">
+            <h2>Featured Destinations</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="slide1.jpg" alt="Tropical Beach">
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpg" alt="Historic City">
+                </div>
+                <div class="slide fade">
+                    <img src="slide3.jpg" alt="Snowy Peaks">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="about" class="card-section">
+            <h2>Meet the Explorer</h2>
+            <div class="profile-card">
+                <img src="profile.png" alt="Alex Rivera" class="profile-image">
+                <h3 class="profile-name">Alex Rivera</h3>
+                <p class="profile-title">Travel Photographer & Blogger</p>
+                <p class="profile-education">42 Countries Visited & Counting</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fa fa-globe"></i></a>
+                    <a href="#" class="social-icon"><i class="fa fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fa fa-facebook"></i></a>
+                </div>
+                <button class="contact-btn" onclick="alert('Contact Alex at alex@wanderlust.com')">Contact</button>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section id="goals" class="card-section">
+            <h2>2026 World Exploration Goal</h2>
+            <p>Click below to log another milestone toward visiting 50 countries!</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">0%</div>
+            </div>
+            <button id="increase-progress" class="action-btn">Log New Destination (+10%)</button>
+            <button id="reset-progress" class="reset-btn">Reset</button>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQs) -->
+        <section id="faq" class="card-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible">How do I plan budget-friendly international trips?</button>
+            <div class="collapsible-content">
+                <p>Book flights 2–3 months in advance, travel during shoulder seasons, and use local public transit instead of private taxis.</p>
+            </div>
+
+            <button class="collapsible">What camera gear do you pack?</button>
+            <div class="collapsible-content">
+                <p>A lightweight mirrorless camera, a 24-70mm versatile zoom lens, extra batteries, and a compact carbon-fiber tripod.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image (Member Login) -->
+        <section id="login" class="form-bg-section">
+            <img src="form-bg.jpg" alt="Sunset Horizon" class="form-bg-img">
+            <div class="form-container">
+                <h2>Join the Travel Club</h2>
+                <form action="#" method="post">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    
+                    <button type="submit">Sign In</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

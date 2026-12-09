@@ -1,0 +1,338 @@
+/* Global Styles & Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* 3. Side Navigation */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 180px;
+    background-color: #1e293b;
+    padding: 15px 10px;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.side-nav a {
+    display: block;
+    color: #f8fafc;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #334155;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.side-nav a:hover {
+    background-color: #0ea5e9;
+    transform: translateX(4px);
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 200px;
+    padding: 20px;
+    max-width: 1100px;
+}
+
+.card-section {
+    background: #ffffff;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* 1. Transparent Image Text */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(15, 23, 42, 0.65);
+    color: #ffffff;
+    padding: 25px 40px;
+    border-radius: 10px;
+    text-align: center;
+    width: 80%;
+}
+
+.overlay-text h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fade {
+    animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* 5. Profile Card */
+.profile-card {
+    width: 300px;
+    margin: 0 auto;
+    background: #f8fafc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    padding: 25px 20px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #0ea5e9;
+}
+
+.profile-name {
+    font-size: 20px;
+    margin: 15px 0 5px;
+}
+
+.profile-title {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 5px;
+}
+
+.profile-education {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #475569;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #0ea5e9;
+}
+
+.contact-btn {
+    margin-top: 15px;
+    background: #1e293b;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #0ea5e9;
+}
+
+/* 6. Progress Bar */
+.progress-container {
+    width: 80%;
+    margin: 20px auto;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 30px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #10b981;
+    color: white;
+    font-weight: bold;
+    line-height: 30px;
+    border-radius: 20px;
+    transition: width 0.4s ease-in-out;
+}
+
+.action-btn, .reset-btn {
+    padding: 10px 20px;
+    font-size: 15px;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background 0.3s ease;
+}
+
+.action-btn { background: #10b981; }
+.action-btn:hover { background: #059669; }
+.reset-btn { background: #64748b; }
+.reset-btn:hover { background: #475569; }
+
+/* 7. Collapsible Section */
+.collapsible {
+    background-color: #0284c7;
+    color: white;
+    cursor: pointer;
+    padding: 14px 20px;
+    width: 80%;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.collapsible:hover {
+    background-color: #0369a1;
+}
+
+.collapsible-content {
+    width: 80%;
+    margin: 0 auto 10px;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 0 0 6px 6px;
+    display: none;
+    text-align: left;
+}
+
+/* 2. Form on Image */
+.form-bg-section {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 25px 0;
+}
+
+.form-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    width: 320px;
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #0284c7;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .side-nav {
+        position: static;
+        transform: none;
+        width: 100%;
+        border-radius: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+    .side-nav a {
+        margin-bottom: 0;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .form-container {
+        width: 90%;
+    }
+}
