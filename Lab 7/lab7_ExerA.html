@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    ==========================================================================
+    PART 1: IDENTIFIED ERRORS IN ORIGINAL CODE (lab7_ExerA.html)
+    ==========================================================================
+    Error 1 (Line 8): .banner uses 'position: static;' instead of 'position: relative;', so .banner-text is not positioned inside the banner image.
+    Error 2 (Line 12): .banner-text uses 'background-color: rgb(0, 0, 0);' (solid black) instead of 'rgba(0, 0, 0, 0.5)' for a transparent background.
+    Error 3 (Line 38): 'document.getElementsByClassName("slides")' looks for class "slides" instead of "slide".
+    Error 4 (Line 44): 'slides[slideIndex].style.display = "block";' causes an array index out-of-bounds error because JavaScript arrays are 0-indexed (should be 'slides[slideIndex - 1]').
+    Error 5 (Line 45): 'setTimeout(showSlides(), 3000);' calls showSlides immediately instead of passing the function name 'showSlides'.
+    Error 6 (Line 50): 'document.getElementById("Join")' uses an uppercase "J", while the button's id is lowercase "join".
+    Error 7 (Line 51): 'if (progress <= 100)' allows progress to go up to 110% (should be 'progress < 100').
+    Error 8 (Line 53): 'document.getElementById("bar").style.width = progress;' is missing the "%" unit (should be 'progress + "%"').
+    Error 9 (Line 57): 'document.querySelector("collapsible")' is missing the dot "." for a class selector (should be '".collapsible"').
+    Error 10 (Line 60): 'if (panel.style.display = "block")' uses a single '=' assignment instead of '===' comparison, preventing the FAQ panel from ever opening.
+    ==========================================================================
+    -->
+
+    <!-- Part 2 (Step 5): Fixed Vertical Side Navigation -->
+    <nav class="side-nav" aria-label="Page Sections">
+        <a href="#banner-section">Banner</a>
+        <a href="#slideshow-section">Gallery</a>
+        <a href="#progress-section">Registration</a>
+        <a href="#faq-section">FAQs</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset to prevent overlap with side navigation) -->
+    <main class="main-content">
+
+        <!-- Banner Section with Transparent Text Overlay -->
+        <section id="banner-section" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="slideshow-section" class="card">
+            <h2>Event Highlights</h2>
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Part 2 (Step 6): Volunteer Registration Progress Bar with Percentage, Reset & Full State -->
+        <section id="progress-section" class="card">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="full-message" class="status-message"></p>
+            <div class="button-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset">Reset</button>
+            </div>
+        </section>
+
+        <!-- Part 2 (Step 7): Frequently Asked Questions (3 Independent Items) -->
+        <section id="faq-section" class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button type="button" class="collapsible">What should I bring on the event day?</button>
+            <div class="content">
+                <p>Please bring a reusable water bottle, hat or sunscreen, and wear comfortable sports attire and closed-toe shoes.</p>
+            </div>
+
+            <button type="button" class="collapsible">Do volunteers receive e-certificates and merit points?</button>
+            <div class="content">
+                <p>Yes, all participants who attend the full session will receive a digital certificate and UMT co-curricular merit points.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to External JavaScript -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
